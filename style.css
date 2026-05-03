@@ -1,0 +1,152 @@
+/* ===== BODY WITH BACKGROUND IMAGE ===== */
+body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+    color: white;
+
+    background: url("FFFFF.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* ===== DARK OVERLAY ===== */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* ===== CARD CONTAINER ===== */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    color: #222;
+    padding: 25px;
+    border-radius: 15px;
+    width: 230px;
+    font-size: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* ===== NAVIGATION ===== */
+.nav {
+    margin-top: 30px;
+}
+
+.nav a {
+    text-decoration: none;
+    margin: 10px;
+    padding: 12px 18px;
+    background: rgba(255,255,255,0.9);
+    color: #0f5ba7;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background: #0f5ba7;
+    color: white;
+}
+
+/* ===== TABLE ===== */
+table {
+    margin: auto;
+    width: 65%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.95);
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+th {
+    background: #0f5ba7;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ===== INPUTS ===== */
+input {
+    padding: 12px;
+    width: 260px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 12px 25px;
+    background: #20b486;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #159a6c;
+}
+
+/* ===== BACK BUTTON ===== */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.9);
+    color: #0f5ba7;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0f5ba7;
+    color: white;
+}
+
+/* ===== MESSAGE TEXT ===== */
+p {
+    margin-top: 15px;
+    font-weight: bold;
+}
